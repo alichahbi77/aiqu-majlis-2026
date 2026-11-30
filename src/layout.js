@@ -6,6 +6,7 @@ const arrow = '<svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>';
 
 export const NAV = [
   { path: '/', label: 'Home' },
+  { path: '/speakers', label: 'Speakers' },
   { path: '/agenda', label: 'Agenda' },
   { path: '/why-join', label: 'Why Join' },
   { path: '/about', label: 'About' },
@@ -44,7 +45,7 @@ export const footer = () => `
           <h4>Event</h4>
           <ul>
             <li>Wednesday, 9 December 2026</li>
-            <li>Dubai, UAE</li>
+            <li>Dusit Thani Hotel, Dubai, UAE</li>
             <li><a href="${REGISTER_URL}" target="_blank" rel="noopener">Register Now</a></li>
           </ul>
         </div>

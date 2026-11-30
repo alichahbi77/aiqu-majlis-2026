@@ -3,6 +3,7 @@ import { header, footer } from './layout.js';
 import { createRouter } from './router.js';
 import { reveal } from './reveal.js';
 import home from './pages/home.js';
+import speakers from './pages/speakers.js';
 import agenda from './pages/agenda.js';
 import whyJoin from './pages/why-join.js';
 import about from './pages/about.js';
@@ -18,7 +19,7 @@ const menu = document.getElementById('menu');
 const router = createRouter({
   outlet,
   notFound,
-  routes: { '/': home, '/agenda': agenda, '/why-join': whyJoin, '/about': about, '/contact': contact },
+  routes: { '/': home, '/speakers': speakers, '/agenda': agenda, '/why-join': whyJoin, '/about': about, '/contact': contact },
   onRender(path) {
     for (const a of document.querySelectorAll('[data-nav]')) {
       a.classList.toggle('active', a.getAttribute('href') === path);

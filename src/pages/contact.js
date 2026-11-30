@@ -17,7 +17,7 @@ ${pageHero('Contact', 'Register &amp; <span class="grad-text">Contact</span>', '
             <ul class="detail-list">
               <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><small>Date</small>Wednesday, 9 December 2026</div></li>
               <li><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Time</small>9:00 AM – 1:30 PM</div></li>
-              <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><small>Location</small>Dubai, UAE · venue to be announced</div></li>
+              <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><small>Location</small>Dusit Thani Hotel, Sheikh Zayed Road, Dubai, UAE</div></li>
             </ul>
             <a href="${REGISTER_URL}" target="_blank" rel="noopener" class="btn btn-blue" style="position:relative;z-index:1">Register now ${arrow}</a>
           </div>

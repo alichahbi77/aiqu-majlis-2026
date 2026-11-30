@@ -1,4 +1,5 @@
 import { REGISTER_URL } from '../layout.js';
+import { speakerGrid } from '../data/speakers.js';
 import { ICON } from '../icons.js';
 import { arrow, cta } from './_shared.js';
 
@@ -28,7 +29,7 @@ export default {
           <div class="info-row">
             <div class="info-box">
               <div><span class="info-label">Date</span><span class="info-val">9 December</span><span class="info-sub">Wednesday, 2026</span></div>
-              <div><span class="info-label">Location</span><span class="info-val">Dubai, UAE</span><span class="info-sub">Venue to be announced</span></div>
+              <div><span class="info-label">Location</span><span class="info-val">Dusit Thani Hotel</span><span class="info-sub">Sheikh Zayed Road, Dubai, UAE</span></div>
             </div>
             <div class="info-plain"><span class="info-label">Format</span><span class="info-val">10–15 senior banking &amp;<br>financial crime leaders</span></div>
           </div>
@@ -120,6 +121,16 @@ export default {
         </div>
         <p style="margin-top:2rem;color:#c4b9da">Seats are limited and strictly by invitation only.</p>
         <div class="hero-cta" style="margin-top:1.4rem"><a href="${REGISTER_URL}" target="_blank" rel="noopener" class="btn btn-blue">Register Now ${arrow}</a></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap">
+        <div class="head">
+          <div><span class="eyebrow">04 · The speakers</span><h2>Meet the<br><span class="blue">speakers</span></h2></div>
+          <p>Senior voices from the UAE's banking and financial crime community.</p>
+        </div>
+        ${speakerGrid()}
+        <div class="hero-cta" style="margin-top:2.4rem"><a href="/speakers" class="btn btn-outline">All speakers ${arrow}</a></div>
       </div>
     </section>
 ${cta()}
